@@ -9,3 +9,13 @@ The folders include all files required to understand, reproduce, modify, and fur
 Opencyclone_2.3 explores how an everyday industrial product can be redesigned as an open, repairable, and adaptable system. By making all relevant design and production information publicly accessible, the project encourages local manufacturing, repair, and collaborative development while demonstrating that open-source hardware can achieve the functionality and quality expected from contemporary consumer products.
 
 The repository is intended not only as a source of manufacturing data, but also as a resource for learning, experimentation, and further contributions to the project.
+
+## License
+
+The original CAD files, 3D-printable models and documentation for Opencyclone 2.3 are licensed under the [Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+
+You are free to build, modify and sell vacuum cleaners based on these designs. When sharing the files or an adapted version, credit the creators, link to the licence and indicate what you changed. Share adapted files under the same licence.
+
+## Credits
+
+Opencyclone was started by Lion Sanguinette and Jonathan Stein. Version 2.3 was developed by Lion Sanguinette.
